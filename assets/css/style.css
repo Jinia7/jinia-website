@@ -439,6 +439,8 @@ body[data-lock="true"] { overflow: hidden; }
 .two--single { grid-template-columns: minmax(0, 1fr); }
 .frame .art { width: 100%; height: 100%; }
 .frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* 整张版面要完整看见的设计稿：不裁切，留底色 */
+.frame--fit img { object-fit: contain; }
 
 .cap {
   display: flex;

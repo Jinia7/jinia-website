@@ -247,6 +247,38 @@ const POSTS = [
    ------------------------------------------------------------ */
 const WORKS = [
   {
+    id: "choir-winter",
+    title: "「仲冬声集」专场视觉",
+    titleEn: "Midwinter Voices · Concert Identity",
+    year: "2026",
+    meta: "视觉设计 · 社团实践",
+    course: "大学生艺术团华声合唱团 · 专场演出",
+    desc: "为华声合唱团「仲冬声集」专场做的一整套宣传物料：主海报、节目单、正反面宣传单，以及现场大屏的两版主视觉。现在放的是设计稿，印刷成品等拿到手再补。",
+    art: "w1",
+    img: "assets/img/choir/choir-poster.jpg",
+    fit: true,
+    role: "宣传部部长 · 海报、节目单与宣传物料设计",
+    tools: ["Photoshop", "版式设计", "书法字标", "印刷物料"],
+    brief:
+      "「仲冬声集」是大学生艺术团华声合唱团的美育实践课堂考核暨专场演出。整套物料从一张冬日感的建筑主视觉出发：雪、暖黄的窗光、飘在天空里的五线谱，加上手写感的书法字标。把同一套气质铺到海报、节目单、宣传单和现场大屏上，远看是一回事，凑近看每一件又各自有要交代的信息。",
+    steps: [
+      { k: "01", t: "主题与主视觉", n: "先定「仲冬声集」的调子：冬日雪景里的建筑、暖黄的窗光，配上五线谱和书法字标，做成一张能往各处延展的底图。" },
+      { k: "02", t: "主海报", n: "竖版海报承载全部关键信息——演出名称、时间、地点、节目单与预约码。字标占上半，主视觉压在下半。" },
+      { k: "03", t: "节目单与宣传单", n: "节目单把 21 首曲目和演唱者排成两栏，沿用同一张底图；宣传单正反面再放进指导老师简介和完整曲目，栏宽和字距都按印刷来调。" },
+      { k: "04", t: "现场大屏", n: "把主视觉拉成 16:9，做了标语版「赴一场冬日旋律之约」和演出信息版两版，对应现场不同的使用场景。" },
+    ],
+    /* 专场物料的设计稿（印刷成品还没到手，拿到再补）
+       换 / 加图：把图放进 assets/img/choir/，照下面的格式加一行 */
+    gallery: [
+      { art: "w1", ratio: "frame--34", fit: true, title: "主海报 · 仲冬声集", img: "assets/img/choir/choir-poster.jpg" },
+      { art: "w2", ratio: "frame--32", fit: true, title: "节目单 · 21 首曲目", img: "assets/img/choir/choir-program.jpg" },
+      { art: "w3", ratio: "frame--34", fit: true, title: "宣传单 · 正反面", img: "assets/img/choir/choir-flyer.jpg" },
+      { art: "w4", ratio: "frame--169", fit: true, title: "专场大屏主视觉 · 标语版", img: "assets/img/choir/choir-screen-a.jpg" },
+      { art: "w5", ratio: "frame--169", fit: true, title: "专场大屏主视觉 · 信息版", img: "assets/img/choir/choir-screen-b.jpg" },
+    ],
+    todo: ["印刷成品实拍（海报 / 节目单 / 宣传单）", "专场现场照片"],
+  },
+  {
     id: "small-work",
     title: "小作品",
     titleEn: "Foundation · Final Collection",

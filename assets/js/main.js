@@ -170,7 +170,7 @@
     var open = linked === false ? "article" : "a";
     var href = linked === false ? "" : ' href="project.html?id=' + w.id + '"';
     return "<" + open + ' class="wcard"' + href + ">" +
-      '<div class="frame frame--43">' + frameMedia(w) + "</div>" +
+      '<div class="frame frame--43' + (w.fit ? " frame--fit" : "") + '">' + frameMedia(w) + "</div>" +
       '<div class="wcard__idx"><b>' + pad(n) + "</b><span>" +
       tx(w.year) + " · " + tx(w.meta) + "</span></div>" +
       '<h3 class="wcard__t">' + tx(w.title) + "</h3>" +
@@ -362,7 +362,14 @@
     setT("#projDesc", w.desc);
 
     var f = $("#projFrame");
-    if (f) f.innerHTML = frameMedia(w, "占位图 · 等真实图片");
+    if (f) {
+      /* 完整版面的设计稿不裁切，主图换成更接近的比例框 */
+      if (w.fit) {
+        f.classList.remove("frame--wide");
+        f.classList.add("frame--43", "frame--fit");
+      }
+      f.innerHTML = frameMedia(w, "占位图 · 等真实图片");
+    }
 
     var cap = $("#projCap");
     if (cap) cap.innerHTML = "<b>" + tx(w.title) + "</b><span>" +
@@ -400,7 +407,7 @@
         /* 没写 title 的图就不显示图注那一行 */
         var cap = g.title ? "<b>" + tx(g.title) + "</b>" : "";
         if (g.todo) cap += todo();
-        return '<figure class="gitem"><div class="frame ' + g.ratio + '">' + frameMedia(g) + "</div>" +
+        return '<figure class="gitem"><div class="frame ' + g.ratio + (g.fit ? " frame--fit" : "") + '">' + frameMedia(g) + "</div>" +
           (cap ? '<figcaption class="cap">' + cap + "</figcaption>" : "") +
           "</figure>";
       }).join("");
